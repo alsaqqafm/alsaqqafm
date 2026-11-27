@@ -154,11 +154,11 @@ alsaqqafm@security-ops:~$ cat focus.json
 
 </div>
 
-<!-- ░░░░░░░░░░░░░░░  GITHUB TROPHY  ░░░░░░░░░░░░░░░ -->
+<!-- ░░░░░░░░░░░░░░░  PRODUCTIVE TIME & HIGHLIGHTS  ░░░░░░░░░░░░░░░ -->
 
 <div align="center">
 
-[![Trophy](https://github-profile-trophy.vercel.app/?username=alsaqqafm&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=alsaqqafm&theme=radical&utcOffset=3" alt="Productive Time | alsaqqafm"/>
 
 </div>
 
@@ -170,7 +170,7 @@ alsaqqafm@security-ops:~$ cat focus.json
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=alsaqqafm&bg_color=030712&color=7c3aed&line=00d4ff&point=ec4899&area=true&area_color=7c3aed&hide_border=true&custom_title=Contribution%20Graph%20%7C%20alsaqqafm)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alsaqqafm&theme=radical" alt="Contribution Graph | alsaqqafm" width="100%"/>
 
 </div>
 
