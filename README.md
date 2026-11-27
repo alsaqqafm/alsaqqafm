@@ -1,5 +1,5 @@
 <!-- ═══════════════════════════════════════════════════════════════════════════
-     GITHUB PROFILE README — alsaqqafm (Mohammed Alsaqqaf)
+     GITHUB PROFILE README — alsaqqafm (Mohammed Fayez Alsaqqaf)
      Design System: Cyber / Neon Dark — Matching alsaqqaf-m.vercel.app
      Colors: #030712 BG · #7c3aed Purple · #00d4ff Cyan · #ec4899 Pink
      Language: Professional English + Arabic Welcoming Touches
@@ -8,12 +8,12 @@
 <div align="center">
 
 <!-- ░░░░░░░░░░░░░░░  ARABIC WELCOME  ░░░░░░░░░░░░░░░ -->
-<h2 dir="rtl">
+<h2>
   أهلاً وسهلاً، مرحباً بك في عالمي البرمجي 👋
 </h2>
 
 <!-- ░░░░░░░░░░░░░░░  ANIMATED TYPING HEADER  ░░░░░░░░░░░░░░░ -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=1200&color=7C3AED&center=true&vCenter=true&random=false&width=650&height=70&lines=Mohammed+Alsaqqaf+%7C+alsaqqafm;%F0%9F%9B%A1%EF%B8%8F+Cybersecurity+Specialist;%F0%9F%93%B1+Mobile+App+Developer+(Flutter);%F0%9F%92%BB+Full-Stack+Web+%26+PWA+Engineer;%F0%9F%94%90+Network+Security+%26+Ethical+Hacking;%E2%9A%A1+Building+Secure+Digital+Futures)](https://github.com/alsaqqafm)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2800&pause=1200&color=7C3AED&center=true&vCenter=true&random=false&width=680&height=70&lines=Mohammed+Alsaqqaf+%7C+alsaqqafm;%F0%9F%9B%A1%EF%B8%8F+Cybersecurity+Specialist;%F0%9F%93%B1+Mobile+App+Developer+(Flutter+%26+Dart);%F0%9F%92%BB+Full-Stack+Web+%26+PWA+Engineer;%F0%9F%94%90+Network+Security+%26+Ethical+Hacking;%E2%9A%A1+Building+Secure+Digital+Futures)](https://github.com/alsaqqafm)
 
 <br>
 
@@ -126,8 +126,9 @@ alsaqqafm@security-ops:~$ cat focus.json
 | 📱 [**Student Records**](https://github.com/alsaqqafm/Student-Records) | Flutter app for streamlined student data management in educational institutions | `Flutter` `Dart` `Firebase` |
 | 💊 [**Heyba Pharma Web**](https://github.com/alsaqqafm/heyba-pharma-web) | Modern medical products platform with WhatsApp order integration | `JavaScript` `HTML5` `CSS3` |
 | 🛍️ [**HEYBA-SHEIN**](https://github.com/alsaqqafm/HEYBA-SHEIN) | Full-featured e-commerce store platform | `TypeScript` `Bootstrap` |
-| 🎬 [**MX Player**](https://github.com/alsaqqafm/mx_player_alsaqqaf) | Lightweight universal media player supporting most video formats | `C++` `Qt` |
+| 🎬 [**MX Player**](https://github.com/alsaqqafm/mx_player_alsaqqaf) | Lightweight universal media player supporting most video formats | `C++` |
 | 🍽️ [**Aldar Restaurant**](https://github.com/alsaqqafm/aldar-restaurant) | Restaurant showcase web application | `HTML` `CSS` `JS` |
+| 🌐 [**My Portfolio CV**](https://github.com/alsaqqafm/ALSAQQAF-M) | Personal CV & portfolio website — live at alsaqqaf-m.vercel.app | `HTML` `CSS` `Bootstrap` |
 
 </div>
 
@@ -145,11 +146,15 @@ alsaqqafm@security-ops:~$ cat focus.json
 
 </div>
 
+<!-- ░░░░░░░░░░░░░░░  GITHUB STREAK  ░░░░░░░░░░░░░░░ -->
+
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=alsaqqafm&theme=radical&hide_border=true&background=030712&stroke=7c3aed&ring=ec4899&fire=00d4ff&currStreakLabel=a855f7&sideLabels=0ea5e9&dates=666666" alt="GitHub Streak Stats" width="600"/>
 
 </div>
+
+<!-- ░░░░░░░░░░░░░░░  GITHUB TROPHY  ░░░░░░░░░░░░░░░ -->
 
 <div align="center">
 
@@ -171,7 +176,7 @@ alsaqqafm@security-ops:~$ cat focus.json
 
 ---
 
-<!-- ░░░░░░░░░░░░░░░  SNAKE ANIMATION (auto-generated)  ░░░░░░░░░░░░░░░ -->
+<!-- ░░░░░░░░░░░░░░░  CONTRIBUTION SNAKE  ░░░░░░░░░░░░░░░ -->
 
 ## 🐍 Contribution Snake
 
@@ -186,7 +191,7 @@ alsaqqafm@security-ops:~$ cat focus.json
        src="https://raw.githubusercontent.com/alsaqqafm/alsaqqafm/output/github-contribution-grid-snake-dark.svg"/>
 </picture>
 
-> ⚙️ *Snake animation is auto-generated every 12h via GitHub Actions*
+*⚙️ Snake animation auto-generated every 12h via GitHub Actions*
 
 </div>
 
@@ -218,10 +223,10 @@ alsaqqafm@security-ops:~$ cat focus.json
 
 ```
 Cybersecurity & Networks  ████████████████████░  95%
-Flutter / Dart            ███████████████████░░  90%
 HTML / CSS / Web Dev      ████████████████████░  95%
+Flutter / Dart            ███████████████████░░  90%
 TypeScript / JavaScript   ████████████████░░░░░  80%
-Python                    ████████████████░░░░░  78%
+Python                    ███████████████░░░░░░  78%
 C++ / C#                  ██████████████░░░░░░░  70%
 Docker & DevOps           █████████░░░░░░░░░░░░  45%
 AI Integration            ████████░░░░░░░░░░░░░  40% 🌱 Learning
